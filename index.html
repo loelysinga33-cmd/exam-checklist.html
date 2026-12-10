@@ -204,13 +204,13 @@
 
 <script>
 /* ▼▼ 구글 Apps Script 웹 앱 배포 후 받은 URL을 여기에 붙여 넣으세요 ▼▼ */
-const SCRIPT_URL = "여기에_웹앱_URL_붙여넣기";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwmo26o_cmrPWABlB8PqA0wRo8JczXR3-Bn392P_ZfsV7HUGKCIZh6lRrSrmckqHTjp/exec";
 /* ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲ */
 
 const $ = s => document.querySelector(s);
 const boxes = [...document.querySelectorAll('input[name="c"]')];
 const ITEMS = boxes.map(b => b.value);
-const configured = () => /^https:\/\/script\.google\.com\//.test(SCRIPT_URL);
+const configured = () => /^https:\/\/script\.google\.com\/.*\/exec$/.test(SCRIPT_URL.trim());
 
 function update(){
   const n = boxes.filter(b => b.checked).length;
