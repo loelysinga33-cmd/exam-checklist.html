@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2학기 2회 정기시험 등교 전 체크리스트</title>
+<title>2학기 2차 정기시험 등교 전 체크리스트</title>
 <style>
   :root{
     --bg:#f6f4ef; --card:#ffffff; --ink:#1f2328; --muted:#5f6670;
@@ -86,7 +86,7 @@
 <!-- ===================== 학생용 화면 ===================== -->
 <main id="student">
   <header>
-    <span class="tag">2학기 2회 정기시험 대비</span>
+    <span class="tag">2학기 2차 정기시험 대비</span>
     <h1>월요일은 실제 시험날처럼!<br>등교 전 체크리스트</h1>
     <p class="lead">이번 시험부터 <b>스마트기기 부정행위 예방 절차</b>가 새로 적용되어 사물함, 복장, 전자기기 관리가 훨씬 엄격해졌어요. 월요일(12월 14일)에는 실제 시험날과 똑같이 준비해서 등교합니다. 집에서 하나씩 확인하고 체크해 주세요.</p>
   </header>
@@ -110,26 +110,23 @@
   <form id="form" autocomplete="off">
 
   <div class="card">
-    <h2><span class="num">1</span>사물함·가방</h2>
-    <p class="sub">시험 기간에는 사물함을 완전히 비워야 하고, 가방은 복도에 둡니다.</p>
+    <h2><span class="num">1</span>사물함</h2>
+    <p class="sub">시험 기간에는 사물함을 완전히 비워야 해요.</p>
     <label class="item"><input type="checkbox" name="c" value="사물함 비우기">
-      <span class="t">사물함 안의 교과서·문제집·프린트·개인 물건을 <b>모두 집으로 가져왔어요.</b>
+      <span class="t">사물함 안의 교과서·문제집·프린트·개인 물건을 <b>모두 집으로 가져와야 해요.</b>
       <span class="d">아직 남은 물건이 있다면 오늘 꼭 챙겨 가세요.</span></span></label>
-    <label class="item"><input type="checkbox" name="c" value="가방은 복도·소지품 가방에">
-      <span class="t">시험 중에는 <b>소지품을 모두 가방에 넣고 가방은 복도에</b> 둔다는 걸 알아요.
-      <span class="d">책상 위에는 필기구만 둡니다. 책상 서랍·주머니도 비워요.</span></span></label>
   </div>
 
   <div class="card">
     <h2><span class="num">2</span>복장</h2>
-    <p class="sub">단추와 장신구 같은 금속류도 점검 대상입니다.</p>
+    <p class="sub"><b style="color:var(--ok)">OK · 이렇게 입어요</b> 반팔 체육복 + 후드집업, 또는 긴팔 체육복<br><b style="color:var(--warn)">NO · 안 돼요</b> 단추 있는 생활복·외투, 모자, 장신구(귀걸이·목걸이·팔찌·반지 등)</p>
     <label class="item"><input type="checkbox" name="c" value="체육복 착용">
-      <span class="t">가급적 <b>체육복</b>을 입고 등교해요.</span></label>
+      <span class="t"><b>반팔 체육복 + 후드집업</b> 또는 <b>긴팔 체육복</b>을 입고 등교해요.</span></label>
     <label class="item"><input type="checkbox" name="c" value="단추 스티커 부착 안내 확인">
       <span class="t">단추가 있는 옷(외투 포함)을 입으면 학교에서 나눠 주는 <b>스티커로 단추를 모두 가려야</b> 한다는 걸 알아요.
       <span class="d">되도록 단추 없는 옷을 준비하면 편해요.</span></span></label>
-    <label class="item"><input type="checkbox" name="c" value="장신구·모자 착용 안 함">
-      <span class="t"><b>장신구(액세서리)와 모자</b>는 착용하지 않고 와요.</span></label>
+    <label class="item"><input type="checkbox" name="c" value="단추 생활복·외투·모자·장신구 착용 안 함">
+      <span class="t"><b>단추 있는 생활복·외투, 모자, 장신구</b>(귀걸이·목걸이·팔찌·반지 등)는 착용하지 않아요.</span></label>
   </div>
 
   <div class="card">
@@ -145,7 +142,7 @@
   <div class="card">
     <h2><span class="num">4</span>필기구</h2>
     <label class="item"><input type="checkbox" name="c" value="사인펜·수정테이프·볼펜 준비">
-      <span class="t"><b>사인펜, 수정테이프, 볼펜</b>을 필통에 챙겼어요.</span></label>
+      <span class="t"><b>컴퓨터용 사인펜, 수정테이프, 볼펜</b>을 필통에 챙겼어요.</span></label>
   </div>
 
   <div class="card">
@@ -154,17 +151,26 @@
       <span class="t"><b>아침 방송 전 8시 45분에</b> 교실에 도착하도록 일찍 나와요.
       <span class="d">지각 시 교실에 바로 들어오지 못하고 2층 평가본부에서 전자기기 제출·점검을 받은 뒤 입실하며, 금속탐지기 점검도 받습니다.</span></span></label>
     <label class="item"><input type="checkbox" name="c" value="8:55 교실 이동 확인">
-      <span class="t"><b>8시 55분에 교실을 이동</b>한다는 걸 알아요.</span></label>
+      <span class="t"><b>8시 55분에 앞 번호 15명</b>은 시험 교실로 이동한다는 걸 알아요.</span></label>
+    <label class="item"><input type="checkbox" name="c" value="준비령 시 모든 짐 가방에 넣어 복도로">
+      <span class="t">준비령이 울리면 <b>모든 짐을 가방에 넣어 복도로</b> 내놓아요.
+      <span class="d">· 귀중품은 가져오지 않아요.<br>· 다른 반·다른 사람 가방을 만지거나 기웃거리지 않아요.</span></span></label>
     <label class="item"><input type="checkbox" name="c" value="본시 전 안경 점검">
       <span class="t">본시 전 <b>안경을 벗어 양손과 함께 책상 위에 올려놓고</b> 감독 선생님께 점검을 받아요.</span></label>
-    <label class="item"><input type="checkbox" name="c" value="화장실은 쉬는 시간에·금속탐지기 점검 안내 확인">
-      <span class="t">화장실은 <b>쉬는 시간에</b> 다녀와요. 시험 중에 화장실을 다녀오면 <b>금속탐지기 점검</b>을 받는다는 걸 알아요.
-      <span class="d">점검에 동의하지 않으면 소지품·복장 확인 등 학교가 정한 방법으로 확인합니다.</span></span></label>
+    <label class="item"><input type="checkbox" name="c" value="시험 중 화장실 안내 확인">
+      <span class="t">시험 중 화장실은 <b>부득이한 경우에만</b> 이용해요.
+      <span class="d">· 복도 감독 선생님의 지시를 따라요.<br>· 금속탐지기 검사와 주머니 속 소지품 검사를 받을 수 있어요.<br>· 선생님이 정해 주신 칸을 이용해요.</span></span></label>
     <label class="item"><input type="checkbox" name="c" value="금속탐지기 소리 안내 확인">
       <span class="t">시험 중에 <b>금속탐지기 소리가 수시로 울릴 수 있다</b>는 걸 알아요.
       <span class="d">소리가 나도 놀라지 말고 내 시험에 집중해요.</span></span></label>
     <label class="item"><input type="checkbox" name="c" value="종료 전 퇴실 불가 확인">
-      <span class="t">시험이 끝나기 전에는 <b>교실 밖으로 나갈 수 없다</b>는 걸 알아요.</span></label>  </div>
+      <span class="t">시험이 끝나기 전에는 <b>교실 밖으로 나갈 수 없다</b>는 걸 알아요.</span></label>
+  </div>
+
+  <div class="card" style="background:#fdf3d7;border-color:#f1d98a">
+    <h2>🤝 모두 함께 지키는 세 가지 약속</h2>
+    <p class="sub" style="color:var(--ink);font-size:15.5px;margin:6px 0 0">① 불필요한 논란은 미리 차단하기<br>② 감독관 선생님의 지시에 응하기<br>③ 시간이 지체되지 않도록 적극 협조하기</p>
+  </div>
 
   <div class="card" id="submitCard">
     <h2>✏️ 제출하기</h2>
@@ -187,10 +193,11 @@
   <header>
     <span class="tag">교사용</span>
     <h1>체크리스트 응답 현황</h1>
-    <p class="lead">반을 입력하면 그 반의 응답을 불러옵니다.</p>
+    <p class="lead">교사용 비밀번호와 반을 입력하면 그 반의 응답을 불러옵니다.</p>
   </header>
   <div class="card">
     <div class="row">
+      <input id="tkey" type="password" placeholder="비밀번호" style="width:130px">
       <input id="tban" inputmode="numeric" placeholder="반" style="width:90px">
       <button class="sbtn" id="loadBtn" type="button">불러오기</button>
       <button class="sbtn ghost" id="backBtn" type="button">학생 화면</button>
@@ -264,10 +271,12 @@ $('#loadBtn').onclick = async () => {
   out.innerHTML = '';
   if(!configured()){ show(tmsg, 'err', '파일 안의 SCRIPT_URL을 먼저 설정해 주세요.'); return; }
   const ban = $('#tban').value.trim();
+  const key = $('#tkey').value;
+  if(!key){ show(tmsg, 'err', '비밀번호를 입력해 주세요.'); return; }
   if(!/^\d{1,2}$/.test(ban)){ show(tmsg, 'err', '반을 숫자로 입력해 주세요.'); return; }
   show(tmsg, 'ok', '불러오는 중…');
   try{
-    const res = await fetch(SCRIPT_URL + '?ban=' + encodeURIComponent(ban));
+    const res = await fetch(SCRIPT_URL + '?ban=' + encodeURIComponent(ban) + '&key=' + encodeURIComponent(key));
     const data = await res.json();
     if(!data.ok){ show(tmsg, 'err', data.error || '불러오지 못했어요.'); return; }
     tmsg.className = 'msg';
